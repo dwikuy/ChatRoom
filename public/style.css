@@ -1,0 +1,34 @@
+* { box-sizing: border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; }
+body { margin: 0; background: #0b0f17; color: #e7eefc; }
+.app { max-width: 980px; margin: 0 auto; padding: 16px; }
+
+.topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.brand { font-weight: 700; font-size: 16px; }
+.status { font-size: 12px; padding: 6px 10px; border-radius: 999px; background: #202a3c; }
+
+.card { background: #121a2b; border: 1px solid #22304a; border-radius: 14px; padding: 14px; }
+h1 { margin: 0 0 12px 0; font-size: 20px; }
+label { display: block; margin-top: 10px; font-size: 12px; opacity: .85; }
+input { width: 100%; margin-top: 6px; padding: 10px 12px; border-radius: 10px; border: 1px solid #2a3a59; background: #0f1524; color: #e7eefc; }
+button { margin-top: 12px; padding: 10px 12px; border-radius: 10px; border: 0; background: #3b82f6; color: #fff; font-weight: 700; cursor: pointer; }
+button.ghost { background: transparent; border: 1px solid #2a3a59; }
+
+.hint { opacity: .75; font-size: 12px; margin-top: 10px; }
+.hidden { display: none; }
+
+.grid { display: grid; grid-template-columns: 1fr 240px; gap: 12px; align-items: start; }
+
+.chatCard { display: flex; flex-direction: column; min-height: 560px; }
+.chatHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 13px; opacity: .95; }
+
+.msgList { flex: 1; overflow: auto; padding: 10px; border-radius: 12px; border: 1px solid #22304a; background: #0f1524; }
+.msg { margin: 0 0 10px 0; }
+.meta { font-size: 11px; opacity: .75; margin-bottom: 2px; }
+.bubble { display: inline-block; padding: 8px 10px; border-radius: 12px; background: #18233a; border: 1px solid #22304a; max-width: 85%; word-wrap: break-word; }
+.system .bubble { background: transparent; border-style: dashed; opacity: .85; }
+
+.composer { display: grid; grid-template-columns: 1fr 110px; gap: 10px; margin-top: 10px; }
+.composer button { margin-top: 0; }
+
+.sideCard h2 { margin: 0 0 10px 0; font-size: 14px; }
+.sideCard ul { margin: 0; padding-left: 18px; }

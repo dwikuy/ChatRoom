@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chat WS SPA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">Chat Room (WS + SPA)</div>
+      <div id="connStatus" class="status">DISCONNECTED</div>
+    </header>
+
+    <!-- VIEW: JOIN -->
+    <section id="viewJoin" class="card">
+      <h1>Join Room</h1>
+
+      <label>Nama</label>
+      <input id="inpName" maxlength="20" placeholder="misal: Dwiky" />
+
+      <label>Kode Room</label>
+      <input id="inpRoom" maxlength="12" placeholder="misal: ABC123" />
+
+      <button id="btnJoin">Join</button>
+
+      <p class="hint">Buka 2 tab browser, join room yang sama, lalu coba chat realtime.</p>
+    </section>
+
+    <!-- VIEW: CHAT -->
+    <section id="viewChat" class="grid hidden">
+      <div class="card chatCard">
+        <div class="chatHeader">
+          <div>Room: <b id="lblRoom">-</b> • Kamu: <b id="lblMe">-</b></div>
+          <button id="btnLeave" class="ghost">Leave</button>
+        </div>
+
+        <div id="msgList" class="msgList"></div>
+
+        <form id="chatForm" class="composer">
+          <input id="inpMsg" maxlength="500" placeholder="Tulis pesan..." autocomplete="off" />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+
+      <aside class="card sideCard">
+        <h2>Online</h2>
+        <ul id="userList"></ul>
+      </aside>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
